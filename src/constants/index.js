@@ -287,22 +287,34 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
 // ];
 
 export const workExperiences = [
-    {
-        id: 1,
-        name: 'Hamlet Dubai',
-        pos: 'Web Developer',
-        duration: '2023 - Present',
-        title: "Developed a responsive and visually engaging website for Hamlet Dubai using React and Tailwind CSS. Focused on creating a seamless user experience with clean navigation and dynamic layouts, tailored to the company’s requirements.",
-        icon: 'assets/react.svg',
-        animation: 'victory',
-    },
-    {
-        id: 2,
-        name: 'Bright Kashmir Holidays',
-        pos: 'Full-Stack Developer',
-        duration: '2022 - 2023',
-        title: "Built a professional website for Bright Kashmir Holidays, integrating a React-based front end with a robust Nestjs back end. Delivered a user-friendly platform for showcasing travel services, ensuring fast performance and scalability.",
-        icon: 'assets/nest.png',
-        animation: 'clapping',
-    },
+  {
+    id: 1,
+    name: 'Sync Dynamics',
+    pos: 'Software Development Engineer',
+    duration: 'Feb 2025 - Present',
+    title:
+      "One of two backend developers rebuilding DataForge, a SaaS healthcare platform, migrating from a Flask monolith to a scalable Spring Boot architecture. Designed a multi-tenant, database-per-tenant system and built REST APIs powering appointments, RBAC, subscriptions, and notifications.",
+    icon: '/assets/Spring_Boot.svg',
+    animation: 'victory',
+  },
+  {
+    id: 2,
+    name: 'Bright Kashmir Holidays',
+    pos: 'Full Stack Web Developer',
+    duration: 'November 2024',
+    title:
+      "Developed a responsive travel platform using React and Next.js for a modern, dynamic interface. Implemented reusable UI components and dynamic pages to improve navigation and usability, with a focus on performance and responsiveness across devices.",
+    icon: '/assets/nest.png',
+    animation: 'clapping',
+  },
+  {
+    id: 3,
+    name: 'Hamlet Dubai',
+    pos: 'Web Developer',
+    duration: 'July 2024',
+    title:
+      "Developed a dynamic, user-friendly website using React with a focus on interactive UI and responsive design. Implemented modern styling with Tailwind CSS and built reusable components to improve maintainability, performance, and overall user experience.",
+    icon: '/assets/react.svg',
+    animation: 'salute',
+  },
 ];
